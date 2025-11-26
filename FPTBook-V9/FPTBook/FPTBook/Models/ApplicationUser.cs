@@ -1,15 +1,12 @@
 ﻿using Microsoft.AspNetCore.Identity;
-using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
-using Microsoft.EntityFrameworkCore;
-using System.Security.Claims;
 
 namespace FPTBook.Models
 {
+    // User kế thừa IdentityUser để EF Core Identity tạo bảng AspNetUsers
     public class ApplicationUser : IdentityUser
     {
-        public string FullName { get; set; }
-        public string Home_Address { get; set; }
-
-
+        // Cho phép null để tránh lỗi "required" khi chưa có dữ liệu seed
+        public string? FullName { get; set; }
+        public string? Home_Address { get; set; }
     }
 }

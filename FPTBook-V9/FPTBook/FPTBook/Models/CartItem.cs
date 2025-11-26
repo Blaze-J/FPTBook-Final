@@ -1,20 +1,27 @@
-﻿using System.ComponentModel.DataAnnotations.Schema;
-using System.ComponentModel.DataAnnotations;
+﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace FPTBook.Models
 {
-	public class CartItem
-	{
+    public class CartItem
+    {
+        [Key]
+        public int Id { get; set; }
 
-		[Key]
-		[ScaffoldColumn(false)]
-		[DatabaseGenerated(DatabaseGeneratedOption.Identity)]
-		public int Id { get; set; }
-		public int BookID { get; set; }
-		public Book Book { get; set; }
+        // FK -> Cart
+        [Required]
+        public int CartID { get; set; }
 
-		public int CartID { get; set; }
-		public virtual Cart Cart { get; set; }
-		public int quantity { get; set; }
-	}
+        [ForeignKey(nameof(CartID))]
+        public Cart Cart { get; set; } = null!;
+
+        // FK -> Book
+        [Required]
+        public int BookID { get; set; }
+
+        [ForeignKey(nameof(BookID))]
+        public Book Book { get; set; } = null!;
+
+        public int quantity { get; set; }
+    }
 }

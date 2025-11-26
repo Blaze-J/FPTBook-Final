@@ -4,80 +4,95 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>@ViewData["Title"] - FPTBook</title>
+
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/FPTBook.styles.css" asp-append-version="true" />
-    <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
-@*     <link rel="stylesheet" href="~/css/styles.css" asp-append-version="true" /> *@
-
 </head>
-@{
-    string CurrentURL = Context.Request.Path;
-}
+
 <body>
     <header>
-        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow">
-            <div class="container-fluid">
-                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">FPTBook</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+        <!-- NAVBAR màu cam + chèn text khuyến mãi ở GIỮA -->
+        <nav class="navbar navbar-expand-sm navbar-orange shadow-sm">
+            <div class="container d-flex align-items-center">
+
+                <!-- LEFT: brand -->
+                <a class="navbar-brand d-flex align-items-center brand-link"
+                   asp-area="" asp-controller="Home" asp-action="Index">
+                    <img src="~/Image/Logo.jpg" asp-append-version="true"
+                         alt="FPTBook" style="height:40px" />
+                    <span class="ms-2 fw-semibold text-dark">FPTBook</span>
+                </a>
+
+                <!-- CENTER: promo text -->
+                <div class="flex-grow-1 text-center d-none d-md-block">
+                    <span class="promo-inline">
+                        Giảm <strong>20%</strong> cho đơn đầu tiên trong tuần này – Nhập mã:
+                        <strong>FPTBOOK25</strong>
+                    </span>
+                </div>
+
+                <!-- RIGHT: menu / login -->
+                <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#mainNavbar" aria-controls="mainNavbar"
                         aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
-               
-                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
-                   
-                    <ul class="navbar-nav flex-grow-1">
-                        @if (User.IsInRole("Administrator"))
-                        {
-                            <li class="nav-item">
-                                <a class="nav-link text-dark" asp-area="" asp-controller="Books" asp-action="Index">Dashboard</a>
-                            </li>
-                        }
-                        @if (User.IsInRole("Store Owner"))
-                        {
-                            <li class="nav-item">
-                                <a class="nav-link text-dark" asp-area="" asp-controller="Books" asp-action="Index">Dashboard</a>
-                            </li>
-                        }
-                    </ul>
-                    <div class="w-100 justify-content-center " style="display:flex">
-                        <div class="" style="height:80px; width:fit-content">
-                            <img class="" style="max-height:80px" src="https://upload.wikimedia.org/wikipedia/vi/b/bf/Official_logo_of_Greenwich_Vietnam.png" />
-                        </div>
-                    </div>
 
-                    <partial name="_LoginPartial" />
-                 @*    if (User.IsInRole("Administrator"))
-                    {
-                    <partial name="_DashboardPartial" />
-                    } *@
+                <div id="mainNavbar" class="collapse navbar-collapse flex-grow-0">
+                    <ul class="navbar-nav ms-auto">
+                        @* ví dụ có Dashboard cho admin/owner *@
+                        @if (User.IsInRole("Administrator") || User.IsInRole("Store Owner"))
+                        {
+                            <li class="nav-item me-2">
+                                <a class="nav-link text-dark" asp-controller="Books" asp-action="Index">Dashboard</a>
+                            </li>
+                        }
+
+                        @if (User.IsInRole("Customer"))
+                        {
+                            <li class="nav-item me-2">
+                                <a class="nav-link text-dark" asp-controller="Orders" asp-action="My">My Orders</a>
+                            </li>
+                        }
+
+                        <li class="nav-item">
+                            <partial name="_LoginPartial" />
+                        </li>
+                    </ul>
                 </div>
             </div>
         </nav>
     </header>
 
-        <div class="">
-      @*       @{
-                if (CurrentURL.Contains("dashboard"))
-                {
-                    <partial name="_DashboardPartial" />
-                }
-            } *@
-            <main role="main" class="pb-3">
-                @RenderBody()
-            </main>
+    @if (IsSectionDefined("Hero"))
+    {
+        @RenderSection("Hero", required: false)
+    }
+    else
+    {
+        <div class="mb-4">
+            <img src="~/Image/greenwich-banner.jpg" asp-append-version="true"
+                 alt="Welcome to Greenwich Vietnam"
+                 style="width:100%;height:400px;object-fit:cover;display:block;" />
         </div>
+    }
 
-   
+    <div class="container">
+        <main role="main" class="py-3">
+            @RenderBody()
+        </main>
+    </div>
 
-    <footer class="border-top mt-10  text-muted">
-        <div class="container">
-            &copy; 2023 - FPTBook - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+    <footer class="border-top text-muted">
+        <div class="container py-3">
+            &copy; @DateTime.Now.Year - FPTBook -
+            <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
         </div>
     </footer>
+
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="~/js/site.js" asp-append-version="true"></script>
     @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>

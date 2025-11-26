@@ -1,30 +1,42 @@
-﻿using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+﻿using FPTBook.Models;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
-using FPTBook.Models;
-using System.Reflection.Emit;
 
 namespace FPTBook.Data
 {
+    // DbContext dùng cho cả Identity + các bảng nghiệp vụ
     public class ApplicationDbContext : IdentityDbContext<ApplicationUser>
     {
         public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options)
-            : base(options)
-        {
-        }
+            : base(options) { }
+
+        // DbSet KHỚP với cách các controller đang gọi (_context.Book, _context.Category, ...)
+        public DbSet<Book> Book { get; set; } = null!;
+        public DbSet<Category> Category { get; set; } = null!;
+        public DbSet<Publisher> Publisher { get; set; } = null!;
+        public DbSet<Cart> Cart { get; set; } = null!;
+        public DbSet<CartItem> CartItem { get; set; } = null!;
+        public DbSet<Order> Order { get; set; } = null!;
+        public DbSet<Status> Status { get; set; } = null!;
 
         protected override void OnModelCreating(ModelBuilder builder)
         {
-
             base.OnModelCreating(builder);
 
-        }
-        public DbSet<FPTBook.Models.Category>? Category { get; set; }
-        public DbSet<FPTBook.Models.Book>? Book { get; set; }
-        public DbSet<FPTBook.Models.Order>? Order { get; set; }
+            // Cart 1 - n CartItem
+            builder.Entity<Cart>()
+                   .HasMany(c => c.CartItems)
+                   .WithOne(ci => ci.Cart)
+                   .HasForeignKey(ci => ci.CartID)
+                   .OnDelete(DeleteBehavior.Cascade);
 
-        public DbSet<FPTBook.Models.Status>? Status { get; set; }
-        public DbSet<FPTBook.Models.Publisher>? Publisher { get; set; }
-		public DbSet<FPTBook.Models.Cart>? Cart { get; set; }
-		public DbSet<FPTBook.Models.CartItem>? CartItem { get; set; }
-	}
+            // CartItem -> Book (n - 1)
+            builder.Entity<CartItem>()
+                   .HasOne(ci => ci.Book)
+                   .WithMany()
+                   .HasForeignKey(ci => ci.BookID)
+                   .OnDelete(DeleteBehavior.Cascade);
+        }
+
+    }
 }

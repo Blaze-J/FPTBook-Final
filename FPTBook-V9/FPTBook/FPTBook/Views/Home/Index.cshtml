@@ -1,6 +1,4 @@
-﻿
-
-@model IEnumerable<FPTBook.Models.Book>
+﻿@model IEnumerable<FPTBook.Models.Book>
 @{
 	ViewData["Title"] = "Home Page";
 }
@@ -24,23 +22,23 @@
 			</div>
 
 			<div class="row" style="width:1000px">
-			@foreach (var item in Model)
-			{
+				@foreach (var item in Model)
+				{
 
 
-				<div class="col-lg-4 mb-4" style="border-radius:15px; padding:10px;height:650px">
-					<div class="card" style="height:650px">
-						<img decoding="async" src="@("~/Image/" + item.ImageName)" asp-append-version="true" class="card-img-top" style="padding:5px;height:400px" alt="Book 1">
-						<div class="card-body" style="display:flex;flex-direction:column">
-							<h5 class="card-title">@item.Title</h5>
-								<p class="card-text">@(item.Description.Length>20?item.Description.Substring(0,20):item.Description)</p>
+					<div class="col-lg-4 mb-4" style="border-radius:15px; padding:10px;height:650px">
+						<div class="card" style="height:650px">
+							<img decoding="async" src="@("~/Image/" + item.ImageName)" asp-append-version="true" class="card-img-top" style="padding:5px;height:400px" alt="Book 1">
+							<div class="card-body" style="display:flex;flex-direction:column">
+								<h5 class="card-title">@item.Title</h5>
+								<p class="card-text">@(item.Description.Length > 20 ? item.Description.Substring(0, 20) : item.Description)</p>
 								<p class="card-text">@item.Price.ToString("N0")</p>
-							<a asp-controller="Orders" asp-action="Checkout" asp-route-bookId="@item.Id" class="btn btn-primary" style="margin-bottom:4px;margin-top:auto">Add To Cart</a>
-						</div>
+								<a asp-controller="Orders" asp-action="Checkout" asp-route-bookId="@item.Id" class="btn btn-primary" style="margin-bottom:4px;margin-top:auto">Add To Cart</a>
+							</div>
 
+						</div>
 					</div>
-				</div>
-			}
+				}
 			</div>
 			<div style="display:flex;width:100%;justify-content:center ">
 				<div class="" style=" width:fit-content; padding:5px 10px 5px 10px; background-color:ThreeDDarkShadow; border-radius:10px">
@@ -49,7 +47,7 @@
 						<a href="?page=@i" style="padding:5px" class="page-item">@i</a>
 					}
 				</div>
-				
+
 			</div>
 		</div>
 		<!-- Repeat the above card structure for each book -->

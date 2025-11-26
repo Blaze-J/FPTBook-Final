@@ -1,18 +1,38 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using System;
+using System.ComponentModel.DataAnnotations;
 
 namespace FPTBook.Models
 {
-    public class ComparePassValidation : ValidationAttribute
+    // Áp dụng ở cấp class của model ChangePass
+    [AttributeUsage(AttributeTargets.Class, AllowMultiple = false)]
+    public sealed class ComparePassValidation : ValidationAttribute
     {
-        public override bool IsValid(object value)
+        public ComparePassValidation()
+            : base("Confirm password must match the new password.") { }
+
+        // Dùng overload có ValidationContext để gắn lỗi vào đúng thuộc tính
+        protected override ValidationResult? IsValid(object? value, ValidationContext validationContext)
         {
-            ChangePass pass = value as ChangePass;
-            if (pass.NewPass != pass.ConfirmNewPass)
+            // Nếu không phải model ChangePass thì bỏ qua
+            if (value is not ChangePass pass)
             {
-                ErrorMessage = "ConfirmPass is not same";
-                return false;
+                return ValidationResult.Success;
             }
-            return true;
+
+            // Null-safe
+            var newPass = pass.NewPass ?? string.Empty;
+            var confirm = pass.ConfirmNewPass ?? string.Empty;
+
+            if (!string.Equals(newPass, confirm, StringComparison.Ordinal))
+            {
+                // Trả về lỗi gắn với ConfirmNewPass để hiện ngay dưới ô này
+                return new ValidationResult(
+                    ErrorMessage ?? "Confirm password must match the new password.",
+                    new[] { nameof(ChangePass.ConfirmNewPass) }
+                );
+            }
+
+            return ValidationResult.Success;
         }
     }
 }

@@ -1,0 +1,73 @@
+﻿@model IEnumerable<FPTBook.Models.Order>
+@using System.Linq
+
+@{
+    ViewData["Title"] = "My Orders";
+    Func<FPTBook.Models.Order, int> Total = o =>
+        o?.Cart?.CartItems?.Sum(ci => ci.quantity * (ci.Book?.Price ?? 0)) ?? 0;
+}
+
+<h2 class="mb-3">My Orders</h2>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">@TempData["Success"]</div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-warning">@TempData["Error"]</div>
+}
+
+<table class="table table-hover align-middle">
+    <thead>
+        <tr>
+            <th>Order #</th>
+            <th>Date</th>
+            <th>Status</th>
+            <th>Items</th>
+            <th>Total (₫)</th>
+            <th style="width:180px">Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var o in Model)
+        {
+            var items = o.Cart?.CartItems ?? new List<FPTBook.Models.CartItem>();
+            <tr>
+                <td>@o.Id</td>
+                <td>@o.DateCheckOut.ToString("yyyy-MM-dd HH:mm")</td>
+                <td><span class="badge bg-secondary">@o.Status?.name</span></td>
+                <td>
+                    @if (items.Count == 0)
+                    {
+                        <em>No items</em>
+                    }
+                    else
+                    {
+                        <ul class="mb-0">
+                            @foreach (var it in items)
+                            {
+                                <li>@it.Book?.Title x @it.quantity</li>
+                            }
+                        </ul>
+                    }
+                </td>
+                <td>@String.Format("{0:N0}", Total(o))</td>
+                <td>
+                    @if (string.Equals(o.Status?.name, "Processing", StringComparison.OrdinalIgnoreCase))
+                    {
+                        <form asp-action="Cancel" asp-controller="Orders" method="post" class="d-inline"
+                              onsubmit="return confirm('Bạn chắc chắn muốn hủy đơn này?');">
+                            <input type="hidden" name="id" value="@o.Id" />
+                            <button type="submit" class="btn btn-sm btn-outline-danger">Cancel</button>
+                        </form>
+                    }
+                    else
+                    {
+                        <span class="text-muted">Đã xác nhận / hoàn tất</span>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

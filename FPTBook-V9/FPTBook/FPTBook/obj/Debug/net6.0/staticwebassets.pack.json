@@ -1,399 +1,431 @@
 {
   "Files": [
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\FPTBook.bundle.scp.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\FPTBook.bundle.scp.css",
       "PackagePath": "staticwebassets\\FPTBook.bundle.scp.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\384539343_846360513697419_419528015401815480_n231038065.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\384539343_846360513697419_419528015401815480_n231038065.jpg",
       "PackagePath": "staticwebassets\\Image\\384539343_846360513697419_419528015401815480_n231038065.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\384539343_846360513697419_419528015401815480_n234828087.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\384539343_846360513697419_419528015401815480_n234828087.jpg",
       "PackagePath": "staticwebassets\\Image\\384539343_846360513697419_419528015401815480_n234828087.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\51OV+q4yBkS._AC_UF1000,1000_QL80_.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\51OV+q4yBkS._AC_UF1000,1000_QL80_.jpg",
       "PackagePath": "staticwebassets\\Image\\51OV+q4yBkS._AC_UF1000,1000_QL80_.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\618gXvIEizL._AC_UF1000,1000_QL80_.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\618gXvIEizL._AC_UF1000,1000_QL80_.jpg",
       "PackagePath": "staticwebassets\\Image\\618gXvIEizL._AC_UF1000,1000_QL80_.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\DQ_8414Passport",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\DQ_8414Passport",
       "PackagePath": "staticwebassets\\Image"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Doraemon1.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Doraemon1.jpg",
       "PackagePath": "staticwebassets\\Image\\Doraemon1.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\PT LOP3 2BO233921876.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Logo.jpg",
+      "PackagePath": "staticwebassets\\Image\\Logo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\PT LOP3 2BO233921876.jpg",
       "PackagePath": "staticwebassets\\Image\\PT LOP3 2BO233921876.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\PT LOP3 2BO233939838.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\PT LOP3 2BO233939838.jpg",
       "PackagePath": "staticwebassets\\Image\\PT LOP3 2BO233939838.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Screenshot 2023-09-01 015835231215297.png",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Screenshot 2023-09-01 015835231215297.png",
       "PackagePath": "staticwebassets\\Image\\Screenshot 2023-09-01 015835231215297.png"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Screenshot 2023-11-04 182205231417273.png",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Screenshot 2023-11-04 182205231417273.png",
       "PackagePath": "staticwebassets\\Image\\Screenshot 2023-11-04 182205231417273.png"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Screenshot 2023-11-29 113500",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Screenshot 2023-11-29 113500",
       "PackagePath": "staticwebassets\\Image"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Screenshot 2023-11-29 113500232217668.png",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Screenshot 2023-11-29 113500232217668.png",
       "PackagePath": "staticwebassets\\Image\\Screenshot 2023-11-29 113500232217668.png"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\So_dua_bia_truyen233738226.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\So_dua_bia_truyen233738226.jpg",
       "PackagePath": "staticwebassets\\Image\\So_dua_bia_truyen233738226.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Toan 2233830112.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Toan 2233830112.jpg",
       "PackagePath": "staticwebassets\\Image\\Toan 2233830112.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Toan 2235027340.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Toan 2235027340.jpg",
       "PackagePath": "staticwebassets\\Image\\Toan 2235027340.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Untitled",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Untitled",
       "PackagePath": "staticwebassets\\Image"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Untitled-1",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Untitled-1",
       "PackagePath": "staticwebassets\\Image"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Untitled-1233152551.png",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Untitled-1233152551.png",
       "PackagePath": "staticwebassets\\Image\\Untitled-1233152551.png"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Untitled232604571.png",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Untitled232604571.png",
       "PackagePath": "staticwebassets\\Image\\Untitled232604571.png"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Untitled233101574.png",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\Untitled233101574.png",
       "PackagePath": "staticwebassets\\Image\\Untitled233101574.png"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\bang-dang-quai-kiet234120566.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\bang-dang-quai-kiet234120566.jpg",
       "PackagePath": "staticwebassets\\Image\\bang-dang-quai-kiet234120566.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\bg_upload-removebg-preview230651484.png",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\bg_upload-removebg-preview230651484.png",
       "PackagePath": "staticwebassets\\Image\\bg_upload-removebg-preview230651484.png"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\ca-map-chan-chinh234108355.png",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\ca-map-chan-chinh234108355.png",
       "PackagePath": "staticwebassets\\Image\\ca-map-chan-chinh234108355.png"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\conan234021601.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\conan234021601.jpg",
       "PackagePath": "staticwebassets\\Image\\conan234021601.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\cun-nha-to-ten-gau234134443.png",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\cun-nha-to-ten-gau234134443.png",
       "PackagePath": "staticwebassets\\Image\\cun-nha-to-ten-gau234134443.png"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\gia-bo-sach-giao-khoa-lop-5-2023-2024-1-215830234010510.jpeg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\gia-bo-sach-giao-khoa-lop-5-2023-2024-1-215830234010510.jpeg",
       "PackagePath": "staticwebassets\\Image\\gia-bo-sach-giao-khoa-lop-5-2023-2024-1-215830234010510.jpeg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\lop4_full233953612.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\giay-di-xe-dap-loai-nao-tot-1-jpg-1691564550-09082023140230252707843.webp",
+      "PackagePath": "staticwebassets\\Image\\giay-di-xe-dap-loai-nao-tot-1-jpg-1691564550-09082023140230252707843.webp"
+    },
+    {
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\greenwich-banner.jpg",
+      "PackagePath": "staticwebassets\\Image\\greenwich-banner.jpg"
+    },
+    {
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\greenwich-banner251110593.jpg",
+      "PackagePath": "staticwebassets\\Image\\greenwich-banner251110593.jpg"
+    },
+    {
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\images1254734216.jpg",
+      "PackagePath": "staticwebassets\\Image\\images1254734216.jpg"
+    },
+    {
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\images2255030087.jpg",
+      "PackagePath": "staticwebassets\\Image\\images2255030087.jpg"
+    },
+    {
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\images3255156405.jpg",
+      "PackagePath": "staticwebassets\\Image\\images3255156405.jpg"
+    },
+    {
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\images4255301233.jpg",
+      "PackagePath": "staticwebassets\\Image\\images4255301233.jpg"
+    },
+    {
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\lop4_full233953612.jpg",
       "PackagePath": "staticwebassets\\Image\\lop4_full233953612.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\ma-captcha-la-gi-2234811235.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\ma-captcha-la-gi-2234811235.jpg",
       "PackagePath": "staticwebassets\\Image\\ma-captcha-la-gi-2234811235.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\met-ru-khong-muon-ngu233710044.png",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\met-ru-khong-muon-ngu233710044.png",
       "PackagePath": "staticwebassets\\Image\\met-ru-khong-muon-ngu233710044.png"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\noi-dung-sach-dac-nhan-tam-1280x720233813363.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\noi-dung-sach-dac-nhan-tam-1280x720233813363.jpg",
       "PackagePath": "staticwebassets\\Image\\noi-dung-sach-dac-nhan-tam-1280x720233813363.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\oo_ruby-16afdd1ea90f62931d9107a9126901912a86f5d7194b820aa1f050c94caa8aa7.png",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\oo_ruby-16afdd1ea90f62931d9107a9126901912a86f5d7194b820aa1f050c94caa8aa7.png",
       "PackagePath": "staticwebassets\\Image\\oo_ruby-16afdd1ea90f62931d9107a9126901912a86f5d7194b820aa1f050c94caa8aa7.png"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\shin33234051779.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\shin33234051779.jpg",
       "PackagePath": "staticwebassets\\Image\\shin33234051779.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\than-dong-dat-viet-234037740.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\than-dong-dat-viet-234037740.jpg",
       "PackagePath": "staticwebassets\\Image\\than-dong-dat-viet-234037740.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\tho_va_rua233803666.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\tho_va_rua233803666.jpg",
       "PackagePath": "staticwebassets\\Image\\tho_va_rua233803666.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\tổng_hợp_sách_lớp1233904452.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\tổng_hợp_sách_lớp1233904452.jpg",
       "PackagePath": "staticwebassets\\Image\\tổng_hợp_sách_lớp1233904452.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\vite232325531.svg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\vite232325531.svg",
       "PackagePath": "staticwebassets\\Image\\vite232325531.svg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\ăn khế trả vàng233721473.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\ăn khế trả vàng233721473.jpg",
       "PackagePath": "staticwebassets\\Image\\ăn khế trả vàng233721473.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\ăn khế trả vàng235042530.jpg",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\Image\\ăn khế trả vàng235042530.jpg",
       "PackagePath": "staticwebassets\\Image\\ăn khế trả vàng235042530.jpg"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\css\\site.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\css\\site.css",
       "PackagePath": "staticwebassets\\css\\site.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\favicon.ico",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\favicon.ico",
       "PackagePath": "staticwebassets\\favicon.ico"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\js\\site.js",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\js\\site.js",
       "PackagePath": "staticwebassets\\js\\site.js"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\LICENSE",
       "PackagePath": "staticwebassets\\lib\\bootstrap"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
       "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
       "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
       "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
       "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
       "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
       "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
       "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
       "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
       "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery\\LICENSE.txt",
       "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery\\dist\\jquery.js",
       "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
       "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
     },
     {
-      "Id": "C:\\Users\\GIGABYTE\\Desktop\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "Id": "C:\\Users\\GIGABYTE\\Desktop\\MON-HOC\\ASM-TÂM\\FPTBook\\FPTBook-V9\\FPTBook\\FPTBook\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
       "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
     },
     {

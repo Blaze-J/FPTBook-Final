@@ -9,209 +9,213 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = FPTBook
 build_property.RootNamespace = FPTBook
-build_property.ProjectDir = C:\Users\GIGABYTE\Desktop\FPTBook\FPTBook-V9\FPTBook\FPTBook\
+build_property.ProjectDir = C:\Users\GIGABYTE\Desktop\MON-HOC\ASM-TÂM\FPTBook\FPTBook-V9\FPTBook\FPTBook\
 build_property.RazorLangVersion = 6.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\GIGABYTE\Desktop\FPTBook\FPTBook-V9\FPTBook\FPTBook
+build_property.MSBuildProjectDirectory = C:\Users\GIGABYTE\Desktop\MON-HOC\ASM-TÂM\FPTBook\FPTBook-V9\FPTBook\FPTBook
 build_property._RazorSourceGeneratorDebug = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Login.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Login.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxMb2dpbi5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Logout.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Logout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxMb2dvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Manage/ChangePassword.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Manage/ChangePassword.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxNYW5hZ2VcQ2hhbmdlUGFzc3dvcmQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Manage/Index.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Manage/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxNYW5hZ2VcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Manage/SetPassword.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Manage/SetPassword.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxNYW5hZ2VcU2V0UGFzc3dvcmQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Manage/_Layout.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Manage/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxNYW5hZ2VcX0xheW91dC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Manage/_ManageNav.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Manage/_ManageNav.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxNYW5hZ2VcX01hbmFnZU5hdi5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Manage/_ViewImports.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Manage/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxNYW5hZ2VcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Register.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/Register.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/_ViewImports.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/Account/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxfVmlld0ltcG9ydHMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/_ValidationScriptsPartial.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZhbGlkYXRpb25TY3JpcHRzUGFydGlhbC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/_ViewImports.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/_ViewStart.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Areas/Identity/Pages/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Accounts/ChangePass.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Accounts/ChangePass.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudHNcQ2hhbmdlUGFzcy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Accounts/Index.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Accounts/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudHNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Books/Create.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Books/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQm9va3NcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Books/Delete.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Books/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQm9va3NcRGVsZXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Books/Details.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Books/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQm9va3NcRGV0YWlscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Books/Edit.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Books/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQm9va3NcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Books/Index.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Books/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQm9va3NcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Categories/Create.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Categories/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcmllc1xDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Categories/Delete.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Categories/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcmllc1xEZWxldGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Categories/Details.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Categories/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcmllc1xEZXRhaWxzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Categories/Edit.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Categories/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcmllc1xFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Categories/Index.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Categories/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcmllc1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Categories/ListCategory.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Categories/ListCategory.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcmllc1xMaXN0Q2F0ZWdvcnkuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Categories/RequestNewCategory.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Categories/RequestNewCategory.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcmllc1xSZXF1ZXN0TmV3Q2F0ZWdvcnkuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Home/Index.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Home/Privacy.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/CartIndex.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/CartIndex.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJzXENhcnRJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/ChangeStatus.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/ChangeStatus.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJzXENoYW5nZVN0YXR1cy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/Checkout.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/Checkout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJzXENoZWNrb3V0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/CheckOutForm.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/CheckOutForm.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJzXENoZWNrT3V0Rm9ybS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/Delete.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJzXERlbGV0ZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/Details.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJzXERldGFpbHMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/Edit.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJzXEVkaXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/Index.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJzXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/RecordIndex.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/My.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJzXE15LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Orders/RecordIndex.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3JkZXJzXFJlY29yZEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Publishers/Create.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Publishers/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHVibGlzaGVyc1xDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Publishers/Delete.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Publishers/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHVibGlzaGVyc1xEZWxldGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Publishers/Details.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Publishers/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHVibGlzaGVyc1xEZXRhaWxzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Publishers/Edit.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Publishers/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHVibGlzaGVyc1xFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Publishers/Index.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Publishers/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHVibGlzaGVyc1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Shared/Error.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Shared/_DashboardPartial.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Shared/_DashboardPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9EYXNoYm9hcmRQYXJ0aWFsLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Shared/_LoginPartial.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Shared/_LoginPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Mb2dpblBhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/_ViewImports.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/_ViewStart.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/GIGABYTE/Desktop/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Shared/_Layout.cshtml]
+[C:/Users/GIGABYTE/Desktop/MON-HOC/ASM-TÂM/FPTBook/FPTBook-V9/FPTBook/FPTBook/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-bm79rppy57

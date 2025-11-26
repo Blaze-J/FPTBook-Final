@@ -27,7 +27,7 @@ public static class Seed
                 UserName = "admin@gmail.com",
                 Email = "admin@gmail.com",
                 EmailConfirmed = true,
-                FullName = "bunpro",
+                FullName = "An",
                 Home_Address = "123"
             };
 

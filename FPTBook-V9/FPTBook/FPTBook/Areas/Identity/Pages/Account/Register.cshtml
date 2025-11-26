@@ -4,49 +4,57 @@
     ViewData["Title"] = "Register";
 }
 
-
-
 <div class="container">
-    <h1 style="justify-content:center;width:100%;display:flex">@ViewData["Title"]</h1>
-    <div class="" style="display:flex;justify-content:center">
-        <div class="" style="width:500px">
-            <form id="registerForm" asp-route-returnUrl="@Model.ReturnUrl" style="padding:30px 20px 30px 20px;border-radius:30px;background-color:ThreeDDarkShadow;color:white" method="post">
-                <h2>Create a new account.</h2>
-                <hr />
-                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
-                <div class="form-floating mb-4" style="color:black">
-                    <input asp-for="Input.Email"  class="form-control" autocomplete="username" aria-required="true" />
-                    <label asp-for="Input.Email"></label>
-                    <span asp-validation-for="Input.Email" class="text-danger"></span>
-                </div>
+    <h1 class="text-center mb-4">@ViewData["Title"]</h1>
 
-                <div class="form-floating  mb-4" style="color:black">
-                    <input asp-for="Input.FullName" style="color:black" class="form-control" autocomplete="fullname" aria-required="true" />
-                    <label asp-for="Input.FullName"></label>
-                    <span asp-validation-for="Input.FullName" class="text-danger"></span>
-                </div>
-                <div class="form-floating  mb-4" style="color:black">
-                    <input asp-for="Input.Password" style="color:black" class="form-control" autocomplete="password" aria-required="true" />
-                    <label asp-for="Input.Password"></label>
-                    <span asp-validation-for="Input.Password" class="text-danger"></span>
-                </div>
-                <div class="form-floating  mb-4" style="color:black">
-                    <input asp-for="Input.ConfirmPassword" style="color:black" class="form-control" autocomplete="new-password" aria-required="true" />
-                    <label asp-for="Input.ConfirmPassword"></label>
-                    <span asp-validation-for="Input.ConfirmPassword" class="text-danger"></span>
-                </div>
-                <div class="form-floating  mb-4" style="color:black">
-                    <input asp-for="Input.Home_Address" style="color:black" class="form-control" autocomplete="=home_address" aria-required="true" />
-                    <label asp-for="Input.Home_Address"></label>
-                    <span asp-validation-for="Input.Home_Address" class="text-danger"></span>
-                </div>
-                <button id="registerSubmit" type="submit" class="w-100 btn btn-lg btn-primary">Register</button>
-            </form>
-        </div>
+    <div class="auth-card">
+        <h2 class="auth-title">Create a new account.</h2>
+        <hr />
 
+        <form id="registerForm" asp-route-returnUrl="@Model.ReturnUrl" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <!-- Email -->
+            <div class="mb-3">
+                <label asp-for="Input.Email" class="form-label"></label>
+                <input asp-for="Input.Email" class="form-control" autocomplete="username" aria-required="true" />
+                <span asp-validation-for="Input.Email" class="text-danger"></span>
+            </div>
+
+            <!-- Full name -->
+            <div class="mb-3">
+                <label asp-for="Input.FullName" class="form-label"></label>
+                <input asp-for="Input.FullName" class="form-control" autocomplete="name" aria-required="true" />
+                <span asp-validation-for="Input.FullName" class="text-danger"></span>
+            </div>
+
+            <!-- Password -->
+            <div class="mb-3">
+                <label asp-for="Input.Password" class="form-label"></label>
+                <input asp-for="Input.Password" class="form-control" autocomplete="new-password" aria-required="true" />
+                <span asp-validation-for="Input.Password" class="text-danger"></span>
+            </div>
+
+            <!-- Confirm password -->
+            <div class="mb-3">
+                <label asp-for="Input.ConfirmPassword" class="form-label"></label>
+                <input asp-for="Input.ConfirmPassword" class="form-control" autocomplete="new-password" aria-required="true" />
+                <span asp-validation-for="Input.ConfirmPassword" class="text-danger"></span>
+            </div>
+
+            <!-- Home address -->
+            <div class="mb-3">
+                <label asp-for="Input.Home_Address" class="form-label"></label>
+                <input asp-for="Input.Home_Address" class="form-control" autocomplete="street-address" aria-required="true" />
+                <span asp-validation-for="Input.Home_Address" class="text-danger"></span>
+            </div>
+
+            <button id="registerSubmit" type="submit" class="btn btn-primary w-100">
+                Register
+            </button>
+        </form>
     </div>
 </div>
-
 
 @section Scripts {
     <partial name="_ValidationScriptsPartial" />
